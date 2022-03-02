@@ -1,9 +1,8 @@
-import React from "react"
-import github from "../../images/GitHub.png"
+import Image from "next/image"
+import type { NextPage } from "next"
+import github from "../../public/GitHub.png"
 
-interface Props {}
-
-const introPicbed: React.FC<Props> = function (props) {
+const introPicbed: NextPage = function () {
     return (
         <div className="introPicbed">
             <h1>Image-host</h1>
@@ -12,7 +11,7 @@ const introPicbed: React.FC<Props> = function (props) {
             </a>
             <i>
                 <a href="https://github.com/Tokunaga-X/Moving-Picture">
-                    <img src={github} alt="" />
+                    <Image src={github} alt="github" />
                 </a>
             </i>
         </div>

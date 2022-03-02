@@ -1,9 +1,8 @@
-import React from "react"
-import douban from "../../images/douban.png"
+import Image from "next/image"
+import type { NextPage } from "next"
+import douban from "../../public/douban.png"
 
-interface Props {}
-
-const introMymovie: React.FC<Props> = function (props) {
+const IntroMovie: NextPage = function () {
     return (
         <div className="introMymovie">
             <h1>My-movie-log | xyc</h1>
@@ -12,11 +11,11 @@ const introMymovie: React.FC<Props> = function (props) {
             </a>
             <i>
                 <a href="https://www.douban.com/people/68930030/">
-                    <img src={douban} alt="douban" />
+                    <Image src={douban} alt="douban" />
                 </a>
             </i>
         </div>
     )
 }
 
-export default introMymovie
+export default IntroMovie
